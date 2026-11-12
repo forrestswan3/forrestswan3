@@ -8,17 +8,40 @@
 
 I built and run the IT and operations backbone of a Florida insurance agency: the firewall, VPN and file server; the IT budget and service desk; and the internal software the team works in every day — AI-assisted document intake, underwriting-notice triage, a staff portal with its own KPI and task trackers, and training and licensing apps. Everything below is generated from a private project tracker, so the numbers are current.
 
-[![Website](https://img.shields.io/badge/Website-forrestswan3.github.io-1D726C?style=flat-square)](https://forrestswan3.github.io/) [![Case studies](https://img.shields.io/badge/Case%20studies-24-2C9C95?style=flat-square)](https://forrestswan3.github.io/work/) [![Resume](https://img.shields.io/badge/Resume-PDF-0B1F33?style=flat-square)](https://forrestswan3.github.io/resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-forrestswan3-0A66C2?style=flat-square)](https://www.linkedin.com/in/forrestswan3/) [![Contact](https://img.shields.io/badge/Contact-forrestswan3.github.io%2Fcontact-3A6EA5?style=flat-square)](https://forrestswan3.github.io/contact/)
+[![Website](https://img.shields.io/badge/Website-forrestswan3.github.io-1D726C?style=flat-square)](https://forrestswan3.github.io/) [![Case studies](https://img.shields.io/badge/Case%20studies-25-2C9C95?style=flat-square)](https://forrestswan3.github.io/work/) [![Resume](https://img.shields.io/badge/Resume-PDF-0B1F33?style=flat-square)](https://forrestswan3.github.io/resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-forrestswan3-0A66C2?style=flat-square)](https://www.linkedin.com/in/forrestswan3/) [![Contact](https://img.shields.io/badge/Contact-forrestswan3.github.io%2Fcontact-3A6EA5?style=flat-square)](https://forrestswan3.github.io/contact/)
 
 ### This quarter
 
 <!-- gen:quarter -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/quarter-dark.svg"><img src="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/quarter-light.svg" alt="Q4 2026 delivery scorecard: 31 delivered (4 new systems, 27 improvements)" width="820"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/quarter-dark.svg"><img src="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/quarter-light.svg" alt="Q4 2026 delivery scorecard: 54 delivered (5 new systems, 49 improvements)" width="820"></picture>
 
-<details><summary><b>Everything delivered in Q4 2026</b> (31) — click to expand</summary>
+<details><summary><b>Everything delivered in Q4 2026</b> (54) — click to expand</summary>
 
+- 11/12 · [Agency Training Program](https://forrestswan3.github.io/work/training-program/) — How-first rebuild of the training program: six system trainings (underwriting board, past-due tracker, print portal, file intake, IT support agent, EOS scorecard) re-shot to teach the task before the background
+- 11/12 · [Documentation & Quick-Reference Guide Program](https://forrestswan3.github.io/work/documentation-program/) — SOPs and Quick-Reference Guides v2.0 rewritten how-first for six systems, with refreshed Quick-Reference Guide videos
+- 11/12 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) — v2.34 help wording and guided-tour text fix
+- 11/11 · [Agency Training Program](https://forrestswan3.github.io/work/training-program/) — PrintHub training module: help pages, SOP, Quick-Reference Guide and narrated videos
+- 11/11 · [PrintHub — Browser Print Portal](https://forrestswan3.github.io/work/remote-print-server/) — PrintHub v0.2: front door moved to the file server with a store-and-forward relay so every office PC, Wi-Fi device and VPN user can print without a VPN profile
+- 11/11 · [Team Resources Portal + Quick-Launch Hub](https://forrestswan3.github.io/work/team-resources/) — PrintHub added to the Tools menu
+- 11/11 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) — v2.32 close message and display fixes
+- 11/10 · [PrintHub — Browser Print Portal](https://forrestswan3.github.io/work/remote-print-server/) — PrintHub v0.1: browser print portal on the print server
+- 11/10 · [Team Resources Portal + Quick-Launch Hub](https://forrestswan3.github.io/work/team-resources/) — Hub v1.20 PrintHub tile
+- 11/09 · [Agency Training Program](https://forrestswan3.github.io/work/training-program/) — v2.14 light and dark mode across the training app
+- 11/06 · [Agency Training Program](https://forrestswan3.github.io/work/training-program/) — What the Heck is EOS (book) training module with study pages, SOP, Quick-Reference Guide and video
+- 11/06 · [Team Resources Portal + Quick-Launch Hub](https://forrestswan3.github.io/work/team-resources/) — Hub v1.19 calculator tile
+- 11/04 · [Past-Due Task Tracker](https://forrestswan3.github.io/work/past-due-tracker/) — v1.8.1 built-in import layouts locked
+- 11/02 · [Past-Due Task Tracker](https://forrestswan3.github.io/work/past-due-tracker/) — v1.8 past-due onboarding tracked as its own item: screenshot reader handles the new column (7- and 8-column layouts), new dashboard tiles and a two-line onboarding chart
+- 11/02 · [Team Resources Portal + Quick-Launch Hub](https://forrestswan3.github.io/work/team-resources/) — Tools > Rollout Center page with full-page app embed
+- 11/02 · [Rollout Center — New-System Rollout Process and Planning App](https://forrestswan3.github.io/work/rollout-center/) — Shipped
+- 10/29 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) — v2.28 workflow-column board layout
+- 10/28 · [Establishing the Agency IT Department](https://forrestswan3.github.io/work/it-department/) — Public website: slow page loads traced to a stale server address in cached pages after the hosting migration
+- 10/28 · [Team Resources Portal + Quick-Launch Hub](https://forrestswan3.github.io/work/team-resources/) — Team Vision/Traction Organizer (V/TO) page published on the portal
+- 10/27 · [Documentation & Quick-Reference Guide Program](https://forrestswan3.github.io/work/documentation-program/) — Quick-Reference Guide set for the Agency Operations and Systems Management seat, generated from one data file to PDF and spreadsheet
+- 10/27 · [Team Resources Portal + Quick-Launch Hub](https://forrestswan3.github.io/work/team-resources/) — Team roster: contact QR codes added for five more employees
+- 10/27 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) — v2.26 full-detail Slack direct messages on assignment
 - 10/26 · [Establishing the Agency IT Department](https://forrestswan3.github.io/work/it-department/) — Public website administration: former-vendor admin access removed, PHP 8.2 to 8.3, Site Health 3 to 0 recommendations, expired social-feed token restored
 - 10/26 · [Team Resources Portal + Quick-Launch Hub](https://forrestswan3.github.io/work/team-resources/) — Hub v1.18: public agency website tile first in Resources
+- 10/26 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) — v2.25 'Associated with' auto-filled from the agency system on intake, plus a scorecard push fix
 - 10/26 · [UW Triage Board — Developer Handoff for a Web-Platform Rebuild](https://forrestswan3.github.io/work/uw-triage-platform-handoff/) — Shipped
 - 10/23 · [Agency Training Program](https://forrestswan3.github.io/work/training-program/) — Ninety.io (my90) training module: SOP, Quick-Reference Guide, 32-minute video, 57-question bank
 - 10/23 · [Agency Training Program](https://forrestswan3.github.io/work/training-program/) — Exam Training Program training module: 8 knowledge-base pages, SOP, Quick-Reference Guide, 19-minute video, 51-question bank
@@ -57,7 +80,7 @@ I built and run the IT and operations backbone of a Florida insurance agency: th
 ### Portfolio
 
 <!-- gen:glance -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/glance-dark.svg"><img src="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/glance-light.svg" alt="Portfolio at a glance: 24 case studies, 13 in production, 2 in progress, 4 open-source tools" width="820"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/glance-dark.svg"><img src="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/glance-light.svg" alt="Portfolio at a glance: 25 case studies, 13 in production, 1 in progress, 4 open-source tools" width="820"></picture>
 <!-- /gen -->
 
 ### Featured case studies
@@ -75,23 +98,22 @@ I built and run the IT and operations backbone of a Florida insurance agency: th
 | [Past-Due Task Tracker](https://forrestswan3.github.io/work/past-due-tracker/) | ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square) | Weekly past-due counts with OCR/spreadsheet import, Slack digest and EOS scorecard push | **9** releases in 15 days (v1.0 to v1.6.1) · **36** engine + integration tests |
 <!-- /gen -->
 
-➡️ **All 24 case studies: [forrestswan3.github.io/work](https://forrestswan3.github.io/work/)** — source code is private; walkthroughs on request.
+➡️ **All 25 case studies: [forrestswan3.github.io/work](https://forrestswan3.github.io/work/)** — source code is private; walkthroughs on request.
 
 ### Currently building
 
 <!-- gen:building -->
 - [Audit & Compliance Scoring System](https://forrestswan3.github.io/work/audit-system/) ![In Progress](https://img.shields.io/badge/In_Progress-9A6700?style=flat-square)
-- [Remote Printing Service](https://forrestswan3.github.io/work/remote-print-server/) ![In Progress](https://img.shields.io/badge/In_Progress-9A6700?style=flat-square)
 <!-- /gen -->
 
 ### Recently shipped or updated
 
 <!-- gen:recent -->
-- Oct 2026 · [UW Triage Board — Developer Handoff for a Web-Platform Rebuild](https://forrestswan3.github.io/work/uw-triage-platform-handoff/) ![Shipped](https://img.shields.io/badge/Shipped-3A6EA5?style=flat-square)
-- Oct 2026 · [Form Platform Migration — 24 Forms to Google Forms](https://forrestswan3.github.io/work/forms-migration/) ![Shipped](https://img.shields.io/badge/Shipped-3A6EA5?style=flat-square)
-- Oct 2026 · [Team Resources Portal + Quick-Launch Hub](https://forrestswan3.github.io/work/team-resources/) ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square)
-- Oct 2026 · [Establishing the Agency IT Department](https://forrestswan3.github.io/work/it-department/) ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square)
-- Oct 2026 · [AI IT Support Agent — Slack and Web Chat](https://forrestswan3.github.io/work/it-support-agent/) ![Shipped](https://img.shields.io/badge/Shipped-3A6EA5?style=flat-square)
+- Nov 2026 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square)
+- Nov 2026 · [Agency Training Program](https://forrestswan3.github.io/work/training-program/) ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square)
+- Nov 2026 · [Documentation & Quick-Reference Guide Program](https://forrestswan3.github.io/work/documentation-program/) ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square)
+- Nov 2026 · [Team Resources Portal + Quick-Launch Hub](https://forrestswan3.github.io/work/team-resources/) ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square)
+- Nov 2026 · [PrintHub — Browser Print Portal](https://forrestswan3.github.io/work/remote-print-server/) ![Shipped](https://img.shields.io/badge/Shipped-3A6EA5?style=flat-square)
 <!-- /gen -->
 
 ### Open-source tools
@@ -119,4 +141,4 @@ I built and run the IT and operations backbone of a Florida insurance agency: th
 
 **How I work:** the agency's Microsoft 365 tenant is carrier-managed and blocks add-ins, macros and Power Automate, so everything is built with what is permitted — Google Apps Script, Python desktop apps, Zapier/n8n, and a self-hosted NAS — with policy as code, human review queues for anything an automation cannot decide, and an SOP, quick-reference guide and training module shipped with every system.
 
-<sub>Agency project source code is private; walkthroughs are available on request. The open-source tools above are generic and contain no organization data. Case studies omit staff names, network details and client data. Cards and badges are generated from a private project tracker; last updated <!-- gen:updated -->2026-10-26<!-- /gen -->.</sub>
+<sub>Agency project source code is private; walkthroughs are available on request. The open-source tools above are generic and contain no organization data. Case studies omit staff names, network details and client data. Cards and badges are generated from a private project tracker; last updated <!-- gen:updated -->2026-11-12<!-- /gen -->.</sub>
