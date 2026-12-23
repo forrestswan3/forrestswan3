@@ -8,15 +8,27 @@
 
 I built and run the IT and operations backbone of a Florida insurance agency: the firewall, VPN and file server; the IT budget and service desk; and the internal software the team works in every day — AI-assisted document intake, underwriting-notice triage, a staff portal with its own KPI and task trackers, and training and licensing apps. Everything below is generated from a private project tracker, so the numbers are current.
 
-[![Website](https://img.shields.io/badge/Website-forrestswan3.github.io-1D726C?style=flat-square)](https://forrestswan3.github.io/) [![Case studies](https://img.shields.io/badge/Case%20studies-25-2C9C95?style=flat-square)](https://forrestswan3.github.io/work/) [![Resume](https://img.shields.io/badge/Resume-PDF-0B1F33?style=flat-square)](https://forrestswan3.github.io/resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-forrestswan3-0A66C2?style=flat-square)](https://www.linkedin.com/in/forrestswan3/) [![Contact](https://img.shields.io/badge/Contact-forrestswan3.github.io%2Fcontact-3A6EA5?style=flat-square)](https://forrestswan3.github.io/contact/)
+[![Website](https://img.shields.io/badge/Website-forrestswan3.github.io-1D726C?style=flat-square)](https://forrestswan3.github.io/) [![Case studies](https://img.shields.io/badge/Case%20studies-26-2C9C95?style=flat-square)](https://forrestswan3.github.io/work/) [![Resume](https://img.shields.io/badge/Resume-PDF-0B1F33?style=flat-square)](https://forrestswan3.github.io/resume.pdf) [![LinkedIn](https://img.shields.io/badge/LinkedIn-forrestswan3-0A66C2?style=flat-square)](https://www.linkedin.com/in/forrestswan3/) [![Contact](https://img.shields.io/badge/Contact-forrestswan3.github.io%2Fcontact-3A6EA5?style=flat-square)](https://forrestswan3.github.io/contact/)
 
 ### This quarter
 
 <!-- gen:quarter -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/quarter-dark.svg"><img src="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/quarter-light.svg" alt="Q4 2026 delivery scorecard: 54 delivered (5 new systems, 49 improvements)" width="820"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/quarter-dark.svg"><img src="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/quarter-light.svg" alt="Q4 2026 delivery scorecard: 66 delivered (6 new systems, 60 improvements)" width="820"></picture>
 
-<details><summary><b>Everything delivered in Q4 2026</b> (54) — click to expand</summary>
+<details><summary><b>Everything delivered in Q4 2026</b> (66) — click to expand</summary>
 
+- 12/23 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) — v2.42 one-click Slack reminder to the assigned agent
+- 12/21 · [FileGate — Naming Compliance Auditor + AI Intake](https://forrestswan3.github.io/work/filegate/) — Intake engine v1.6 to v1.6.2: uploads no longer wait in a parked queue
+- 12/21 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) — v2.41 every emailed attachment, of any file type, is filed and linked on its card, with an alert when one is missing
+- 12/15 · [Staff Email Signature Standard + Self-Service Page](https://forrestswan3.github.io/work/email-signature-standard/) — v2.0 rebuilt so signatures paste correctly into classic Outlook
+- 11/30 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) — v2.39 follow-up action buttons with due dates, Slack alerts and an on-time measure
+- 11/30 · [Staff Email Signature Standard + Self-Service Page](https://forrestswan3.github.io/work/email-signature-standard/) — Shipped
+- 11/25 · [Establishing the Agency IT Department](https://forrestswan3.github.io/work/it-department/) — Security review of all 14 internal Apps Script projects
+- 11/25 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) — v2.36 fast boot (page, code and data in one trip) and steady scrolling during refreshes
+- 11/24 · [Team Resources Portal + Quick-Launch Hub](https://forrestswan3.github.io/work/team-resources/) — Team page: accountability charts refreshed to the November 2026 version
+- 11/24 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) — v2.35.2 automatic retry for stalled read-only server calls, so one stuck request no longer leaves a blank board
+- 11/18 · [PrintHub — Browser Print Portal](https://forrestswan3.github.io/work/remote-print-server/) — Reliability fixes: a watchdog restarts the relay automatically after an outage caused by a nightly reboot (2026-11-16)
+- 11/17 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) — v2.35 open-card visibility fix: every open card now appears in a lane, so the header count always equals the board
 - 11/12 · [Agency Training Program](https://forrestswan3.github.io/work/training-program/) — How-first rebuild of the training program: six system trainings (underwriting board, past-due tracker, print portal, file intake, IT support agent, EOS scorecard) re-shot to teach the task before the background
 - 11/12 · [Documentation & Quick-Reference Guide Program](https://forrestswan3.github.io/work/documentation-program/) — SOPs and Quick-Reference Guides v2.0 rewritten how-first for six systems, with refreshed Quick-Reference Guide videos
 - 11/12 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) — v2.34 help wording and guided-tour text fix
@@ -80,7 +92,7 @@ I built and run the IT and operations backbone of a Florida insurance agency: th
 ### Portfolio
 
 <!-- gen:glance -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/glance-dark.svg"><img src="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/glance-light.svg" alt="Portfolio at a glance: 25 case studies, 13 in production, 1 in progress, 4 open-source tools" width="820"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/glance-dark.svg"><img src="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/glance-light.svg" alt="Portfolio at a glance: 26 case studies, 13 in production, 1 in progress, 4 open-source tools" width="820"></picture>
 <!-- /gen -->
 
 ### Featured case studies
@@ -98,7 +110,7 @@ I built and run the IT and operations backbone of a Florida insurance agency: th
 | [Past-Due Task Tracker](https://forrestswan3.github.io/work/past-due-tracker/) | ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square) | Weekly past-due counts with OCR/spreadsheet import, Slack digest and EOS scorecard push | **9** releases in 15 days (v1.0 to v1.6.1) · **36** engine + integration tests |
 <!-- /gen -->
 
-➡️ **All 25 case studies: [forrestswan3.github.io/work](https://forrestswan3.github.io/work/)** — source code is private; walkthroughs on request.
+➡️ **All 26 case studies: [forrestswan3.github.io/work](https://forrestswan3.github.io/work/)** — source code is private; walkthroughs on request.
 
 ### Currently building
 
@@ -109,11 +121,11 @@ I built and run the IT and operations backbone of a Florida insurance agency: th
 ### Recently shipped or updated
 
 <!-- gen:recent -->
-- Nov 2026 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square)
-- Nov 2026 · [Agency Training Program](https://forrestswan3.github.io/work/training-program/) ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square)
-- Nov 2026 · [Documentation & Quick-Reference Guide Program](https://forrestswan3.github.io/work/documentation-program/) ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square)
+- Dec 2026 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square)
+- Dec 2026 · [FileGate — Naming Compliance Auditor + AI Intake](https://forrestswan3.github.io/work/filegate/) ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square)
+- Dec 2026 · [Staff Email Signature Standard + Self-Service Page](https://forrestswan3.github.io/work/email-signature-standard/) ![Shipped](https://img.shields.io/badge/Shipped-3A6EA5?style=flat-square)
+- Nov 2026 · [Establishing the Agency IT Department](https://forrestswan3.github.io/work/it-department/) ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square)
 - Nov 2026 · [Team Resources Portal + Quick-Launch Hub](https://forrestswan3.github.io/work/team-resources/) ![Maintained](https://img.shields.io/badge/Maintained-2C9C95?style=flat-square)
-- Nov 2026 · [PrintHub — Browser Print Portal](https://forrestswan3.github.io/work/remote-print-server/) ![Shipped](https://img.shields.io/badge/Shipped-3A6EA5?style=flat-square)
 <!-- /gen -->
 
 ### Open-source tools
@@ -141,4 +153,4 @@ I built and run the IT and operations backbone of a Florida insurance agency: th
 
 **How I work:** the agency's Microsoft 365 tenant is carrier-managed and blocks add-ins, macros and Power Automate, so everything is built with what is permitted — Google Apps Script, Python desktop apps, Zapier/n8n, and a self-hosted NAS — with policy as code, human review queues for anything an automation cannot decide, and an SOP, quick-reference guide and training module shipped with every system.
 
-<sub>Agency project source code is private; walkthroughs are available on request. The open-source tools above are generic and contain no organization data. Case studies omit staff names, network details and client data. Cards and badges are generated from a private project tracker; last updated <!-- gen:updated -->2026-11-12<!-- /gen -->.</sub>
+<sub>Agency project source code is private; walkthroughs are available on request. The open-source tools above are generic and contain no organization data. Case studies omit staff names, network details and client data. Cards and badges are generated from a private project tracker; last updated <!-- gen:updated -->2026-12-23<!-- /gen -->.</sub>
