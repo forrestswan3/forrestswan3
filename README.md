@@ -13,9 +13,9 @@ I built and run the IT and operations backbone of a Florida insurance agency: th
 ### This quarter
 
 <!-- gen:quarter -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/quarter-dark.svg"><img src="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/quarter-light.svg" alt="Q4 2026 delivery scorecard: 66 delivered (6 new systems, 60 improvements)" width="820"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/quarter-dark.svg"><img src="https://raw.githubusercontent.com/forrestswan3/forrestswan3/main/assets/quarter-light.svg" alt="Q4 2026 delivery scorecard: 67 delivered (7 new systems, 60 improvements)" width="820"></picture>
 
-<details><summary><b>Everything delivered in Q4 2026</b> (66) — click to expand</summary>
+<details><summary><b>Everything delivered in Q4 2026</b> (67) — click to expand</summary>
 
 - 12/23 · [UW Triage Engine + Board](https://forrestswan3.github.io/work/uw-triage/) — v2.42 one-click Slack reminder to the assigned agent
 - 12/21 · [FileGate — Naming Compliance Auditor + AI Intake](https://forrestswan3.github.io/work/filegate/) — Intake engine v1.6 to v1.6.2: uploads no longer wait in a parked queue
@@ -83,6 +83,7 @@ I built and run the IT and operations backbone of a Florida insurance agency: th
 - 10/02 · [Past-Due Task Tracker](https://forrestswan3.github.io/work/past-due-tracker/) — v1.4.1–v1.4.3 onboarding handling
 - 10/01 · [Past-Due Task Tracker](https://forrestswan3.github.io/work/past-due-tracker/) — v1.3 spreadsheet import
 - 10/01 · [Team Resources Portal + Quick-Launch Hub](https://forrestswan3.github.io/work/team-resources/) — Hub v1.8.1: Sales and Service pages restored
+- Plus 1 private delivery, counted but not named
 
 </details>
 
